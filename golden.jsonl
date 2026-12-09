@@ -1,0 +1,20 @@
+{"question":"What is the company leave policy?","ground_truth":"Refer to the company's leave policy document."}
+{"question":"How can an employee apply for leave?","ground_truth":"Refer to the leave application procedure."}
+{"question":"What are the working hours?","ground_truth":"Refer to the company's working hours policy."}
+{"question":"What is the attendance policy?","ground_truth":"Refer to the attendance policy document."}
+{"question":"How many sick leaves are allowed?","ground_truth":"Refer to the sick leave policy."}
+{"question":"What is the procedure for emergency leave?","ground_truth":"Refer to the emergency leave procedure."}
+{"question":"What happens if an employee arrives late?","ground_truth":"Refer to the late attendance policy."}
+{"question":"How can employees check their salary details?","ground_truth":"Refer to the payroll policy."}
+{"question":"What is the employee onboarding process?","ground_truth":"Refer to the employee onboarding document."}
+{"question":"What is the company's work from home policy?","ground_truth":"Refer to the work from home policy."}
+{"question":"How can employees request a laptop?","ground_truth":"Refer to the IT asset request procedure."}
+{"question":"What is the company's data security policy?","ground_truth":"Refer to the data security document."}
+{"question":"How should employees report security incidents?","ground_truth":"Refer to the security incident reporting procedure."}
+{"question":"What is the employee resignation process?","ground_truth":"Refer to the resignation policy."}
+{"question":"What is the notice period for employees?","ground_truth":"Refer to the notice period policy."}
+{"question":"How can employees raise an HR complaint?","ground_truth":"Refer to the HR grievance procedure."}
+{"question":"What are the company's performance review procedures?","ground_truth":"Refer to the performance review policy."}
+{"question":"What is the travel reimbursement policy?","ground_truth":"Refer to the travel reimbursement document."}
+{"question":"How can employees claim medical reimbursement?","ground_truth":"Refer to the medical reimbursement policy."}
+{"question":"What is the employee code of conduct?","ground_truth":"Refer to the employee code of conduct document."}
